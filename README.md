@@ -115,4 +115,4 @@ github不更新了，图片都显示不了，去gitee吧。
 | [Element](https://element.eleme.io) | UI框架 | 2.12.0 |
 | [Axios](https://github.com/axios/axios) | HTTP框架 | 0.18.0 |
 
-
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
